@@ -45,7 +45,7 @@ jiter==0.16.0
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 linkify-it-py==2.1.0
-litellm==1.94.1
+litellm==1.109.0
 markdown-it-py==4.2.0
 MarkupSafe==3.0.3
 mdit-py-plugins==0.6.1
