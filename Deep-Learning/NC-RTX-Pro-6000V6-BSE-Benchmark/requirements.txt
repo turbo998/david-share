@@ -28,6 +28,6 @@ seaborn==0.12.2
 torch==2.1.0
 torch>=2.5.0
 tqdm==4.65.0
-transformers==4.44.2
+transformers==5.25.0
 vllm==0.13.0
 vllm>=0.12.0
