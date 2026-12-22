@@ -117,7 +117,7 @@ opentelemetry-proto==1.25.0
 opentelemetry-sdk==1.25.0
 opentelemetry-semantic-conventions==0.46b0
 opentelemetry-util-http==0.46b0
-orjson==3.10.3
+orjson==3.13.0
 overrides==7.7.0
 packaging==23.2
 pandocfilters==1.5.1
